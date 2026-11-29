@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://getolivr.com/sitemap.xml
