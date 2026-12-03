@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Olivr</title>
+<meta name="description" content="Get help with Olivr: saving recipes, the Healthier switch, subscriptions, restoring purchases, deleting your account, and contacting support.">
+<link rel="canonical" href="https://getolivr.com/support/">
+<meta name="theme-color" content="#FAFAF0">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FAFAF0;color:#1B1B13;font-family:Figtree,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:#3F440C;text-underline-offset:3px}a:hover{color:#1B1B13}
+.top{max-width:1100px;margin:0 auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.top img{height:32px;display:block}
+.top nav{display:flex;gap:22px;font-weight:600;font-size:15px;flex-wrap:wrap}
+.top nav a{text-decoration:none}
+.top nav a[aria-current]{color:#5F6616;text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.hero{background:#F0F5D7;border-radius:40px;padding:48px 48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px;position:relative;overflow:hidden}
+.hero h1{margin:0;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:clamp(40px,6vw,64px);line-height:1}
+.hero p{margin:12px 0 0;max-width:520px;color:#4B4A3A;font-size:18px}
+.hero .txt{flex:1 1 380px;min-width:0}
+.hero img{width:190px;height:auto;display:block}
+.contact{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 22px;border-radius:16px;background:#5F6616;color:#FFFFFF;text-decoration:none;font-family:'Baloo 2',sans-serif;font-weight:600;font-size:18px}
+.btn:hover{background:#3F440C;color:#FFFFFF}
+.note{font-size:15px;color:#4B4A3A}
+.cats{margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.cat{display:flex;align-items:center;gap:14px;padding:16px;background:#FFFFFF;border-radius:22px;box-shadow:0 4px 14px rgba(43,46,12,0.06);text-decoration:none;color:#1B1B13;border:1.5px solid transparent}
+.cat:hover{border-color:#5F6616;color:#1B1B13}
+.cat img{width:56px;height:56px;object-fit:contain;flex-shrink:0}
+.cat b{display:block;font-family:'Baloo 2',sans-serif;font-size:18px;line-height:1.15}
+.cat small{display:block;font-size:13px;color:#6B6A58;line-height:1.35;margin-top:2px}
+.faq{max-width:820px;margin:56px auto 0}
+.group{scroll-margin-top:20px;margin-bottom:44px}
+.group h2{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:32px;line-height:1.1;margin:0 0 14px}
+details{background:#FFFFFF;border-radius:20px;box-shadow:0 4px 14px rgba(43,46,12,0.06);padding:0 22px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;font-family:'Baloo 2',sans-serif;font-weight:700;font-size:19px;line-height:1.25}
+summary::-webkit-details-marker{display:none}
+summary span{flex-shrink:0;width:32px;height:32px;border-radius:16px;background:#F0F5D7;color:#3F440C;display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:600;transition:transform .2s}
+details[open] summary span{transform:rotate(45deg)}
+.ans{padding:0 0 18px;color:#3A392C;font-size:16.5px}
+.ans p{margin:0}
+.ans ol{margin:6px 0;padding-left:22px}.ans li{margin:4px 0}
+.still{max-width:1100px;margin:16px auto 80px;padding:0 24px}
+.still>div{background:#5F6616;color:#FFFFFF;border-radius:40px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.still h2{margin:0;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:clamp(32px,4vw,46px);line-height:1.05}
+.still p{margin:10px 0 0;color:#E7EBC9;max-width:460px}
+.still .btn{background:#FFFFFF;color:#1B1B13}
+.still .btn:hover{background:#F0F5D7;color:#1B1B13}
+.info{display:grid;gap:14px;min-width:240px}
+.info div{font-size:15px;color:#E7EBC9}.info b{display:block;color:#FFFFFF;font-size:16px}
+.info a{color:#FFFFFF}
+footer{border-top:1px solid #E5E4D8}
+footer>div{max-width:1100px;margin:0 auto;padding:28px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:14px}
+footer nav{display:flex;gap:22px;flex-wrap:wrap;font-weight:600}
+footer nav a{text-decoration:none}
+footer span{color:#6B6A58;font-size:13px}
+@media (max-width:640px){.hero,.still>div{padding:30px 22px;border-radius:28px}.hero img{width:120px}details{padding:0 16px}summary{font-size:17.5px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="../" aria-label="Olivr home"><img src="../assets/logo.svg" alt="Olivr"></a>
+  <nav><a aria-current="page" href="../support/">Support</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Use</a></nav>
+</header>
+<main>
+  <div class="wrap">
+    <div class="hero">
+      <div class="txt">
+        <h1>How can we help?</h1>
+        <p>Answers to common questions about Olivr. Can’t find what you need? Email us and a real person will get back to you.</p>
+        <div class="contact">
+          <a class="btn" href="mailto:support@getolivr.com?subject=Olivr%20support">Email support</a>
+          <span class="note">support@getolivr.com</span>
+        </div>
+      </div>
+      <img src="../assets/mascot-phone.png" alt="Olivr the olive mascot holding a phone">
+    </div>
+    <nav class="cats" aria-label="Help topics"><a class="cat" href="#getting-started"><img src="../assets/mascot-phone.png" alt=""><span><b>Getting started</b><small>Saving your first recipe</small></span></a><a class="cat" href="#features"><img src="../assets/mascot-swap.png" alt=""><span><b>Using Olivr</b><small>Healthier, nutrition, planner, groceries</small></span></a><a class="cat" href="#subscription"><img src="../assets/mascot-celebrate.png" alt=""><span><b>Subscription & billing</b><small>Plans, trial, cancel, refunds</small></span></a><a class="cat" href="#account"><img src="../assets/mascot-heart.png" alt=""><span><b>Account & data</b><small>Sign in, delete account, privacy</small></span></a><a class="cat" href="#troubleshooting"><img src="../assets/mascot-inspect.png" alt=""><span><b>Troubleshooting</b><small>Imports, share sheet, purchases</small></span></a></nav>
+  </div>
+  <div class="faq wrap"><section id="getting-started" class="group"><h2>Getting started</h2><details><summary>What is Olivr?<span aria-hidden="true">+</span></summary><div class="ans"><p>Olivr turns recipes you find on Instagram, TikTok, YouTube, Facebook and recipe websites into clean, easy-to-follow recipes with estimated nutrition. You can make any recipe healthier with one tap, keep everything in cookbooks, plan your week and build a grocery list.</p></div></details><details><summary>How do I save a recipe from Instagram or TikTok?<span aria-hidden="true">+</span></summary><div class="ans"><ol><li>Open the post or video and tap <b>Share</b>.</li><li>Choose <b>Olivr</b> from the share sheet. The first time, you may need to tap <b>More</b> to find it.</li><li>Check the ingredients and steps, then tap <b>Save recipe</b>.</li><li>Tap <b>Open in Olivr</b> to see the full recipe with nutrition.</li></ol></div></details><details><summary>Can I save recipes from websites or other places?<span aria-hidden="true">+</span></summary><div class="ans"><p>Yes. Share any recipe page from Safari or another browser to Olivr. Inside the app you can also paste a link or text, scan a screenshot, or type a recipe yourself.</p></div></details><details><summary>Which devices does Olivr work on?<span aria-hidden="true">+</span></summary><div class="ans"><p>Olivr works on iPhone and iPad. Your recipes are tied to your Olivr account, so sign in with the same account on each device.</p></div></details></section><section id="features" class="group"><h2>Using Olivr</h2><details><summary>What does the Healthier switch do?<span aria-hidden="true">+</span></summary><div class="ans"><p>Open a recipe and turn on <b>Healthier</b>. Olivr swaps heavier ingredients for lighter ones to cut calories, carbs and fat and add protein. Turn it off any time to see the original recipe again.</p></div></details><details><summary>How accurate is the nutrition information?<span aria-hidden="true">+</span></summary><div class="ans"><p>Nutrition is estimated per serving from the recipe’s ingredients. Use it as a helpful guide, not as medical or dietary advice.</p></div></details><details><summary>How do I organise recipes into cookbooks?<span aria-hidden="true">+</span></summary><div class="ans"><p>Every recipe lands in <b>All recipes</b>. On the <b>Cookbooks</b> tab, tap <b>New cookbook</b> to start a collection, such as Dinner or Snacks, and add recipes to it.</p></div></details><details><summary>How does the meal planner work?<span aria-hidden="true">+</span></summary><div class="ans"><p>Go to the <b>Planner</b> tab, pick a day, and tap <b>+</b> next to Breakfast, Lunch, Dinner or Snack to add a saved recipe. You can also add a recipe to your plan from the recipe screen.</p></div></details><details><summary>How does the grocery list work?<span aria-hidden="true">+</span></summary><div class="ans"><p>On any recipe, tap <b>Groceries</b> and choose the ingredients you need. With Healthier on, you can pick the healthier or original ingredients. Your list is sorted by aisle, you can tick items off as you shop, and share the list with anyone.</p></div></details><details><summary>How do I turn notifications on or off?<span aria-hidden="true">+</span></summary><div class="ans"><p>In Olivr, go to <b>Settings</b> and use the <b>Cooking reminders</b> switch. You can also manage notifications in your iPhone’s Settings → Notifications → Olivr.</p></div></details></section><section id="subscription" class="group"><h2>Subscription & billing</h2><details><summary>How much does Olivr cost?<span aria-hidden="true">+</span></summary><div class="ans"><p>Olivr is a subscription app with a weekly plan and an annual plan. There is no free version. The annual plan starts with a 3-day free trial, once per Apple ID, if Apple says you are eligible. The exact price for your country is shown in the app before you subscribe.</p></div></details><details><summary>How do I cancel my subscription or free trial?<span aria-hidden="true">+</span></summary><div class="ans"><p>Subscriptions are managed by Apple. Cancel at least 24 hours before your trial or current period ends to avoid being charged again.<ol><li>In Olivr: <b>Settings → Account → Manage subscription</b>.</li><li>Or on your iPhone: <b>Settings → [your name] → Subscriptions → Olivr → Cancel Subscription</b>.</li></ol>Deleting the app or your Olivr account does not cancel your subscription.</p></div></details><details><summary>How do I get a refund?<span aria-hidden="true">+</span></summary><div class="ans"><p>All payments are processed by Apple, so we can’t issue refunds ourselves. You can request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Apple decides refunds under its own policies.</p></div></details><details><summary>I switched phones. How do I restore my subscription?<span aria-hidden="true">+</span></summary><div class="ans"><p>Sign in to the same Apple ID you subscribed with, open Olivr and tap <b>Restore purchases</b>. You’ll find it on the paywall, on the sign-in screen and in <b>Settings → Account</b>.</p></div></details></section><section id="account" class="group"><h2>Account & data</h2><details><summary>Do I need an account?<span aria-hidden="true">+</span></summary><div class="ans"><p>Yes. You create an Olivr account after subscribing so your recipes, cookbooks, meal plans and grocery lists are saved and available when you sign in again.</p></div></details><details><summary>How do I delete my account and data?<span aria-hidden="true">+</span></summary><div class="ans"><p>In Olivr, go to <b>Settings → Delete account and data</b> and confirm. This permanently deletes your profile, recipes, cookbooks, meal plans and grocery lists, and cannot be undone. It does not cancel your Apple subscription, so cancel that first. Can’t open the app? Email <a href="mailto:support@getolivr.com">support@getolivr.com</a> from the address on your account and we’ll delete it for you.</p></div></details><details><summary>How do you use my data?<span aria-hidden="true">+</span></summary><div class="ans"><p>Olivr never sells your data, shows ads or tracks you across other apps. Read the full details in our <a href="../privacy-policy/">Privacy Policy</a>.</p></div></details></section><section id="troubleshooting" class="group"><h2>Troubleshooting</h2><details><summary>I can’t find Olivr in the share sheet<span aria-hidden="true">+</span></summary><div class="ans"><p>Tap <b>Share</b>, scroll the row of apps to the end and tap <b>More</b>. Find Olivr, switch it on, and drag it near the top of your Favorites so it’s easy to reach next time. If it still doesn’t appear, update Olivr to the latest version and restart your iPhone.</p></div></details><details><summary>It says there’s no recipe in this post<span aria-hidden="true">+</span></summary><div class="ans"><p>Olivr needs the post or page to include the recipe’s ingredients or steps, in the caption, the video or the page. Try a post that shows the full recipe, or paste the recipe text into Olivr instead.</p></div></details><details><summary>The import fails or the post won’t open<span aria-hidden="true">+</span></summary><div class="ans"><p>Check your internet connection and try again. Private, deleted or age-restricted posts can’t be opened. If a public post keeps failing, email us the link and we’ll take a look.</p></div></details><details><summary>I subscribed but Olivr is asking me to subscribe again<span aria-hidden="true">+</span></summary><div class="ans"><p>Make sure you’re signed in to the same Apple ID you subscribed with, then tap <b>Restore purchases</b>. If that doesn’t fix it, email us with your Olivr account email and we’ll sort it out.</p></div></details><details><summary>How do I report a bug or suggest a feature?<span aria-hidden="true">+</span></summary><div class="ans"><p>Email <a href="mailto:support@getolivr.com">support@getolivr.com</a> with what happened, your iPhone model and iOS version, and a screenshot if you can. We read every message, including feature ideas.</p></div></details></section></div>
+  <section class="still" id="contact">
+    <div>
+      <div>
+        <h2>Still need help?</h2>
+        <p>Email us with your question and, if it’s about your account or subscription, the email address you use for Olivr. We reply to every message, usually within 2 business days.</p>
+        <div class="contact"><a class="btn" href="mailto:support@getolivr.com?subject=Olivr%20support">Email support@getolivr.com</a></div>
+      </div>
+      <div class="info">
+        <div><b>Email</b><a href="mailto:support@getolivr.com">support@getolivr.com</a></div>
+        <div><b>Developer</b>Suraj Lakhwa</div>
+        <div><b>Address</b>New Delhi, India</div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div>
+  <a href="../" aria-label="Olivr home"><img src="../assets/logo.svg" alt="Olivr" style="height:24px;display:block"></a>
+  <nav><a href="../support/">Support</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms of Use</a><a href="mailto:support@getolivr.com">support@getolivr.com</a></nav>
+  <span>© 2026 Olivr. All rights reserved.</span>
+</div></footer>
+</body>
+</html>
